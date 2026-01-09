@@ -12,3 +12,4 @@ def test_local_get_hello(base_url_local):
     response = requests.get(url)
 
     assert response.status_code == 200
+    
